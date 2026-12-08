@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-01.2">
+<meta name="app-version" content="2026-12-08.1">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -358,7 +358,8 @@ footer span{color:var(--gold);}
   <div style="max-width:760px;margin:18px auto 0;">
     <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:3px;color:var(--muted);margin-bottom:10px;">Choose Today's Plan</div>
     <select class="plan-dd" id="plan-dropdown" onchange="setPlan(this.value)">
-      <option value="tue-dec1-upper-focus-7030" selected>💪⚡ Tue Dec 1 · Upper Focus 70/30 · 60 Min</option>
+      <option value="tue-dec8-back-in-groove-lower-6040" selected>🦵🔄 Tue Dec 8 · Back in the Groove · Lower Focus 60/40 · 70 Min</option>
+      <option value="tue-dec1-upper-focus-7030">💪⚡ Tue Dec 1 · Upper Focus 70/30 · 60 Min</option>
       <option value="mon-nov30-dynamic-lower-7030">🦵⚡ Mon Nov 30 · Dynamic Lower Focus 70/30 · 70 Min</option>
       <option value="wed-nov25-fullbody-pickleball-primer">🏓💪 Wed Nov 25 · Full Body · Pickleball Primer · 60 Min</option>
       <option value="tue-nov17-upper-focus-6040">💪🔄 Tue Nov 17 · Upper Focus 60/40 · 60 Min</option>
@@ -439,7 +440,48 @@ footer span{color:var(--gold);}
   <!-- WED NOV 25 FULL BODY · PICKLEBALL PRIMER · 60 MIN -->
   <!-- MON NOV 30 DYNAMIC LOWER FOCUS · 70/30 · 70 MIN -->
   <!-- TUE DEC 1 UPPER FOCUS · 70/30 · 60 MIN -->
-  <div class="plan-panel active" id="plan-tue-dec1-upper-focus-7030">
+  <!-- TUE DEC 8 BACK IN THE GROOVE · LOWER FOCUS 60/40 · 70 MIN -->
+  <div class="plan-panel active" id="plan-tue-dec8-back-in-groove-lower-6040">
+    <h2 style="color:#00d4ff;margin:0 0 10px 0;">🦵🔄 Tuesday, December 8 — Back in the Groove · Lower Focus</h2>
+    <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">60% Lower · 40% Upper · 70 Minutes · Supersets + Core + Zone 2 Cardio + Mobility</p>
+    <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">First session back after a few days off sick. Effort around 6–7 out of 10, stop any set that turns into a grind, and drink extra water. Above-the-neck symptoms are fine at this effort; with fever, chest congestion or body aches, do only the warm-up, the Zone 2 cardio and the mobility. Log Leg Press on its core lift card.</p>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Warm-up + Mobility Flow</div><div class="ph-time">0–10 min</div></div>
+      <div class="ex" data-xp="15" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Incline Walk + Mobility Flow <span class="xp-badge">+15 XP</span></div><div class="ex-detail">Incline treadmill walk 6 min at 10–12% and 3.0 mph | Cat-cow ×8 | 90/90 hip switches ×6 each side | World's Greatest Stretch ×3 each side | Open books ×6 each side | Deep squat hold 30 sec</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span><span class="tag t-mobility">Mobility</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🦵</span><div class="ph-name">Superset A — Leg Press + Chest</div><div class="ph-time">10–24 min</div></div>
+      <div class="ex" data-xp="45" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Leg Press — 3 × 12 <span class="xp-badge">+45 XP</span></div><div class="ex-detail">230 → 270 → 300 | Controlled, full range | Log on the Leg Press card</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Machine Chest Press — 3 × 12 <span class="xp-badge">+40 XP</span></div><div class="ex-detail">140 → 160 → 180</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🏋️</span><div class="ph-name">Superset B — Step-Up + Lats</div><div class="ph-time">24–36 min</div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">DB Step-Up — 3 × 8 each leg <span class="xp-badge">+40 XP</span></div><div class="ex-detail">30 → 35 → 35 lb each hand | 18–20 in box | Drive through the front heel</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Wide-Grip Lat Pulldown — 3 × 12 <span class="xp-badge">+40 XP</span></div><div class="ex-detail">110 → 120 → 130</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🎯</span><div class="ph-name">Superset C — Hinge + Shoulders</div><div class="ph-time">36–46 min</div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Cable Pull-Through — 3 × 12 <span class="xp-badge">+35 XP</span></div><div class="ex-detail">50 → 60 → 70 | Hinge at the hips, squeeze the glutes at the top</div><div class="ex-tags"><span class="tag t-lower">Lower</span><span class="tag t-mobility">Mobility</span></div></div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Cable Y-Raise — 2 × 15 <span class="xp-badge">+25 XP</span></div><div class="ex-detail">10 → 15 | Light, shoulder health</div><div class="ex-tags"><span class="tag t-upper">Upper</span><span class="tag t-shoulder">Shoulder</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Core</div><div class="ph-time">46–54 min</div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Cable Woodchopper (High to Low) — 3 × 10 each side <span class="xp-badge">+30 XP</span></div><div class="ex-detail">30 → 35</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Reverse Crunch — 3 × 12 <span class="xp-badge">+30 XP</span></div><div class="ex-detail">Slow, curl the hips up</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>❤️</span><div class="ph-name">Zone 2 Cardio</div><div class="ph-time">54–64 min</div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Zone 2 Rower or Air Bike — 10 min <span class="xp-badge">+40 XP</span></div><div class="ex-detail">Steady, conversational pace | HR around 120–135</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🧘</span><div class="ph-name">Mobility Finish</div><div class="ph-time">64–70 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Mobility Finish <span class="xp-badge">+10 XP</span></div><div class="ex-detail">Couch stretch 45 sec each side | Pigeon pose 45 sec each side | Thread-the-needle ×6 each side | Doorway pec stretch 30 sec each side | Child's pose 45 sec</div><div class="ex-tags"><span class="tag t-flexibility">Flexibility</span></div></div></div>
+    </div>
+
+    <p style="text-align:center;color:#00d4ff;margin-top:15px;font-weight:bold;font-size:1.1em;">🦵🔄 BACK IN THE GROOVE. LET'S BE GREAT, PAPPASITO! 👑</p>
+  </div>
+
+  <div class="plan-panel" id="plan-tue-dec1-upper-focus-7030">
     <h2 style="color:#00d4ff;margin:0 0 10px 0;">💪⚡ Tuesday, December 1 — Upper Focus</h2>
     <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">70% Upper · 30% Lower · 60 Minutes · Supersets + Core + Cardio + Mobility</p>
     <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">Second session of Week 6. Legs are sore from Monday plus pickleball, so the lower 30% is light machine work to flush them out. Fresh upper movements, none from the last three sessions. Log Bench and the DB shoulder press on their core lift cards. Short on time? Cut bench to 3 sets and drop the suitcase carry.</p>
@@ -3391,7 +3433,7 @@ var ctrs={};for(var i=0;i<LIFTS.length;i++)ctrs[LIFTS[i]]=0;
 var logType='LEG DAY';
 var histFilt='all';
 var autoT=null;
-var currentPlan='tue-dec1-upper-focus-7030';
+var currentPlan='tue-dec8-back-in-groove-lower-6040';
 var _currentSessId=null;
 
 // S() and L() defined earlier (before HARDCODED_XP init)
@@ -3454,6 +3496,7 @@ function syncLogType(){
 // Maps each plan ID to the session type that should auto-fill on the Log tab
 // Non-standard exercises per plan — auto-populated into Quick Log (names pre-filled, fully editable)
 var PLAN_QUICK_EXERCISES={
+  'tue-dec8-back-in-groove-lower-6040':['Leg Press','Machine Chest Press','DB Step-Up','Wide-Grip Lat Pulldown','Cable Pull-Through','Cable Y-Raise','Cable Woodchopper','Reverse Crunch','Zone 2 Cardio'],
   'tue-dec1-upper-focus-7030':['Barbell Bench Press','Barbell Bent-Over Row','Seated DB Shoulder Press','Straight-Arm Cable Pulldown','EZ-Bar Curl','Cable Rope Triceps Pushdown','Leg Extension','Lying Leg Curl','Suitcase Carry','Cable Crunch','Rower Intervals'],
   'mon-nov30-dynamic-lower-7030':['Box Jump','Hacksaw Squat','Barbell Hip Thrust','Romanian Deadlift','DB Bulgarian Split Squat','Seated Calf Raise','Chin-Up','Parallel Bar Dip','Reverse Pec Deck','Hanging Knee Raise','Pallof Press','Stairmaster Intervals'],
   'wed-nov25-fullbody-pickleball-primer':['Goblet Squat','Single-Arm DB Row','DB Romanian Deadlift','Incline DB Press','Cossack Lunge','Half-Kneeling Cable Pulldown','Cable Face Pull','Pallof Press','Hanging Knee Raise','Side Plank with Reach'],
@@ -3707,6 +3750,7 @@ var PLAN_QUICK_EXERCISES={
 };
 
 var PLAN_TYPES={
+  'tue-dec8-back-in-groove-lower-6040':'BACK IN THE GROOVE · LOWER FOCUS · 60/40',
   'tue-dec1-upper-focus-7030':'UPPER FOCUS · 70/30',
   'mon-nov30-dynamic-lower-7030':'DYNAMIC LOWER FOCUS · 70/30',
   'wed-nov25-fullbody-pickleball-primer':'FULL BODY · PICKLEBALL PRIMER',
