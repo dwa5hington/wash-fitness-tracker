@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-08.2">
+<meta name="app-version" content="2026-12-12.1">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -358,7 +358,8 @@ footer span{color:var(--gold);}
   <div style="max-width:760px;margin:18px auto 0;">
     <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:3px;color:var(--muted);margin-bottom:10px;">Choose Today's Plan</div>
     <select class="plan-dd" id="plan-dropdown" onchange="setPlan(this.value)">
-      <option value="tue-dec8-back-in-groove-lower-6040" selected>🦵🔄 Tue Dec 8 · Back in the Groove · Lower Focus 60/40 · 70 Min</option>
+      <option value="sat-dec12-stress-reset-cardio-core-mobility" selected>🧘❤️ Sat Dec 12 · Stress Reset · Cardio + Core + Mobility · 90 Min</option>
+      <option value="tue-dec8-back-in-groove-lower-6040">🦵🔄 Tue Dec 8 · Back in the Groove · Lower Focus 60/40 · 70 Min</option>
       <option value="tue-dec1-upper-focus-7030">💪⚡ Tue Dec 1 · Upper Focus 70/30 · 60 Min</option>
       <option value="mon-nov30-dynamic-lower-7030">🦵⚡ Mon Nov 30 · Dynamic Lower Focus 70/30 · 70 Min</option>
       <option value="wed-nov25-fullbody-pickleball-primer">🏓💪 Wed Nov 25 · Full Body · Pickleball Primer · 60 Min</option>
@@ -441,7 +442,40 @@ footer span{color:var(--gold);}
   <!-- MON NOV 30 DYNAMIC LOWER FOCUS · 70/30 · 70 MIN -->
   <!-- TUE DEC 1 UPPER FOCUS · 70/30 · 60 MIN -->
   <!-- TUE DEC 8 BACK IN THE GROOVE · LOWER FOCUS 60/40 · 70 MIN -->
-  <div class="plan-panel active" id="plan-tue-dec8-back-in-groove-lower-6040">
+  <!-- SAT DEC 12 STRESS RESET · CARDIO + CORE + MOBILITY · 90 MIN -->
+  <div class="plan-panel active" id="plan-sat-dec12-stress-reset-cardio-core-mobility">
+    <h2 style="color:#00d4ff;margin:0 0 10px 0;">🧘❤️ Saturday, December 12 — Stress Reset</h2>
+    <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">Cardio + Core + Mobility · 80–90 Minutes · 45–60 Min Treadmill + 30 Min Core &amp; Mobility</p>
+    <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">A day to blow off stress and leave feeling lighter, not wrecked. Keep the treadmill conversational, around 120–135 HR, with nasal breathing when you can and no holding the rails. Doing 45 minutes total? Skip the second climb. Nothing today goes on a core lift card; log everything in Quick Log.</p>
+
+    <div class="phase"><div class="ph-hdr"><span>❤️</span><div class="ph-name">Treadmill — Incline Walk</div><div class="ph-time">0–60 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Warm-up Walk — 5 min <span class="xp-badge">+10 XP</span></div><div class="ex-detail">3.0 mph | 3% incline</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span></div></div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">First Climb — 15 min <span class="xp-badge">+35 XP</span></div><div class="ex-detail">3.2–3.4 mph | 8–10% incline | Settle in</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span></div></div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Main Block — 15 min <span class="xp-badge">+40 XP</span></div><div class="ex-detail">3.2–3.4 mph | 12% incline | Optional: 4 × 1 min pushes at 3.8 mph, 2 min easy between</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span></div></div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Ease Off — 5 min <span class="xp-badge">+10 XP</span></div><div class="ex-detail">3.5 mph | 6% incline</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span></div></div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Second Climb — 15 min <span class="xp-badge">+35 XP</span></div><div class="ex-detail">3.2–3.4 mph | 10–12% incline | Skip if doing 45 min total</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span></div></div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Cool-down Walk — 5 min <span class="xp-badge">+10 XP</span></div><div class="ex-detail">2.8–3.0 mph | 0–2% incline</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🧘</span><div class="ph-name">Mobility Flow — 2 Rounds</div><div class="ph-time">10 min</div></div>
+      <div class="ex" data-xp="20" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Mobility Flow <span class="xp-badge">+20 XP</span></div><div class="ex-detail">90/90 hip switches ×8 each side | Cat-cow ×10, slow breaths | World's Greatest Stretch ×4 each side | Open books ×8 each side | Deep squat hold 45 sec</div><div class="ex-tags"><span class="tag t-mobility">Mobility</span><span class="tag t-flexibility">Flexibility</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Core Circuit — 3 Rounds</div><div class="ph-time">12 min</div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Dead Bug — 3 × 10 each side <span class="xp-badge">+30 XP</span></div><div class="ex-detail">Low back pressed into the floor</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Cable Woodchopper (High to Low) — 3 × 10 each side <span class="xp-badge">+30 XP</span></div><div class="ex-detail">30 → 35</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Bird Dog — 3 × 8 each side <span class="xp-badge">+25 XP</span></div><div class="ex-detail">2-sec hold at full reach</div><div class="ex-tags"><span class="tag t-core">Core</span><span class="tag t-mobility">Mobility</span></div></div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Side Plank — 3 × 30 sec each side <span class="xp-badge">+25 XP</span></div><div class="ex-detail">Hips high, straight line</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🌬️</span><div class="ph-name">Stretch + Breathe</div><div class="ph-time">8 min</div></div>
+      <div class="ex" data-xp="15" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Stretch + Box Breathing <span class="xp-badge">+15 XP</span></div><div class="ex-detail">Couch stretch 45 sec each side | Pigeon pose 45 sec each side | Seated hamstring stretch 60 sec | Child's pose 60 sec | Box breathing 2 min (4 in, 4 hold, 4 out, 4 hold)</div><div class="ex-tags"><span class="tag t-flexibility">Flexibility</span></div></div></div>
+    </div>
+
+    <p style="text-align:center;color:#00d4ff;margin-top:15px;font-weight:bold;font-size:1.1em;">🧘❤️ BREATHE IT OUT. LET'S BE GREAT, PAPPASITO! 👑</p>
+  </div>
+
+  <div class="plan-panel" id="plan-tue-dec8-back-in-groove-lower-6040">
     <h2 style="color:#00d4ff;margin:0 0 10px 0;">🦵🔄 Tuesday, December 8 — Back in the Groove · Lower Focus</h2>
     <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">60% Lower · 40% Upper · 70 Minutes · Supersets + Core + Zone 2 Cardio + Mobility</p>
     <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">First session back after a few days off sick. Effort around 6–7 out of 10, stop any set that turns into a grind, and drink extra water. Above-the-neck symptoms are fine at this effort; with fever, chest congestion or body aches, do only the warm-up, the Zone 2 cardio and the mobility. Log Leg Press on its core lift card.</p>
@@ -3434,7 +3468,7 @@ var ctrs={};for(var i=0;i<LIFTS.length;i++)ctrs[LIFTS[i]]=0;
 var logType='LEG DAY';
 var histFilt='all';
 var autoT=null;
-var currentPlan='tue-dec8-back-in-groove-lower-6040';
+var currentPlan='sat-dec12-stress-reset-cardio-core-mobility';
 var _currentSessId=null;
 
 // S() and L() defined earlier (before HARDCODED_XP init)
@@ -3497,6 +3531,7 @@ function syncLogType(){
 // Maps each plan ID to the session type that should auto-fill on the Log tab
 // Non-standard exercises per plan — auto-populated into Quick Log (names pre-filled, fully editable)
 var PLAN_QUICK_EXERCISES={
+  'sat-dec12-stress-reset-cardio-core-mobility':['Treadmill Incline Walk','Dead Bug','Cable Woodchopper','Bird Dog','Side Plank'],
   'tue-dec8-back-in-groove-lower-6040':['Leg Press','Machine Chest Press','DB Step-Up','Wide-Grip Lat Pulldown','Cable Pull-Through','Cable Y-Raise','Cable Woodchopper','Reverse Crunch','Zone 2 Cardio'],
   'tue-dec1-upper-focus-7030':['Barbell Bench Press','Barbell Bent-Over Row','Seated DB Shoulder Press','Straight-Arm Cable Pulldown','EZ-Bar Curl','Cable Rope Triceps Pushdown','Leg Extension','Lying Leg Curl','Suitcase Carry','Cable Crunch','Rower Intervals'],
   'mon-nov30-dynamic-lower-7030':['Box Jump','Hacksaw Squat','Barbell Hip Thrust','Romanian Deadlift','DB Bulgarian Split Squat','Seated Calf Raise','Chin-Up','Parallel Bar Dip','Reverse Pec Deck','Hanging Knee Raise','Pallof Press','Stairmaster Intervals'],
@@ -3751,6 +3786,7 @@ var PLAN_QUICK_EXERCISES={
 };
 
 var PLAN_TYPES={
+  'sat-dec12-stress-reset-cardio-core-mobility':'STRESS RESET · CARDIO + CORE + MOBILITY',
   'tue-dec8-back-in-groove-lower-6040':'BACK IN THE GROOVE · LOWER FOCUS · 60/40',
   'tue-dec1-upper-focus-7030':'UPPER FOCUS · 70/30',
   'mon-nov30-dynamic-lower-7030':'DYNAMIC LOWER FOCUS · 70/30',
