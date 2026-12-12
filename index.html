@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-12.1">
+<meta name="app-version" content="2026-12-12.2">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -358,7 +358,7 @@ footer span{color:var(--gold);}
   <div style="max-width:760px;margin:18px auto 0;">
     <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:3px;color:var(--muted);margin-bottom:10px;">Choose Today's Plan</div>
     <select class="plan-dd" id="plan-dropdown" onchange="setPlan(this.value)">
-      <option value="sat-dec12-stress-reset-cardio-core-mobility" selected>🧘❤️ Sat Dec 12 · Stress Reset · Cardio + Core + Mobility · 90 Min</option>
+      <option value="sat-dec12-stress-reset-cardio-core-mobility" selected>🧘❤️ Fri Dec 11 · Stress Reset · Cardio + Core + Mobility · 90 Min</option>
       <option value="tue-dec8-back-in-groove-lower-6040">🦵🔄 Tue Dec 8 · Back in the Groove · Lower Focus 60/40 · 70 Min</option>
       <option value="tue-dec1-upper-focus-7030">💪⚡ Tue Dec 1 · Upper Focus 70/30 · 60 Min</option>
       <option value="mon-nov30-dynamic-lower-7030">🦵⚡ Mon Nov 30 · Dynamic Lower Focus 70/30 · 70 Min</option>
@@ -442,9 +442,9 @@ footer span{color:var(--gold);}
   <!-- MON NOV 30 DYNAMIC LOWER FOCUS · 70/30 · 70 MIN -->
   <!-- TUE DEC 1 UPPER FOCUS · 70/30 · 60 MIN -->
   <!-- TUE DEC 8 BACK IN THE GROOVE · LOWER FOCUS 60/40 · 70 MIN -->
-  <!-- SAT DEC 12 STRESS RESET · CARDIO + CORE + MOBILITY · 90 MIN -->
+  <!-- FRI DEC 11 STRESS RESET · CARDIO + CORE + MOBILITY · 90 MIN -->
   <div class="plan-panel active" id="plan-sat-dec12-stress-reset-cardio-core-mobility">
-    <h2 style="color:#00d4ff;margin:0 0 10px 0;">🧘❤️ Saturday, December 12 — Stress Reset</h2>
+    <h2 style="color:#00d4ff;margin:0 0 10px 0;">🧘❤️ Friday, December 11 — Stress Reset</h2>
     <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">Cardio + Core + Mobility · 80–90 Minutes · 45–60 Min Treadmill + 30 Min Core &amp; Mobility</p>
     <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">A day to blow off stress and leave feeling lighter, not wrecked. Keep the treadmill conversational, around 120–135 HR, with nasal breathing when you can and no holding the rails. Doing 45 minutes total? Skip the second climb. Nothing today goes on a core lift card; log everything in Quick Log.</p>
 
@@ -3407,6 +3407,8 @@ var LEVELS=[
 // ═══════ END LEVEL SYSTEM ═══════
 
 var HARDCODED_SESSIONS=[
+{id:'sess_1797054431516',date:'Fri, Dec 11, 2026',type:'STRESS RESET · CARDIO + CORE + MOBILITY',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Fri Dec 11 Stress Reset — cardio and recovery day to blow off stress. Treadmill circuit done: 5 min warm-up walk, First Climb 15 min split into 5 min forward incline walk, 5 min backward incline walk and 5 min jog (MODIFIED), 5 min ease-off walk, Second Climb 15 min with the same forward/backward/jog split (MODIFIED), 5 min cool-down walk. Massage chair recovery about 30 min (BONUS). Mobility flow, core circuit (Dead Bug, Cable Woodchopper, Bird Dog, Side Plank) and stretch + box breathing not done.'},
+{id:'pb_20261209',date:'Wed, Dec 9, 2026',type:'PICKLEBALL',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Pickleball 162 min · 606 cal · avg HR 110 · 2 sessions combined',pickleball:{min:162,cal:606,hr:110,bouts:[{min:120,cal:464,hr:111},{min:42,cal:142,hr:108}],notes:[]}},
 {id:'sess_1796752073036',date:'Tue, Dec 8, 2026',type:'BACK IN THE GROOVE · LOWER FOCUS · 60/40',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[{w:'230',r:'12',f:'Easy',done:true},{w:'270',r:'12',f:'Easy',done:true},{w:'320',r:'12',f:'Easy',done:true},{w:'360',r:'12',f:'Medium',done:true}],note:'Superset w/ calf push 3x30 (same weight as leg press)'},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Tue Dec 8 Back in the Groove Lower Focus 60/40 — first session back after a few days off sick, Week 7. Incline walk and mobility flow done. Leg Press 230/270/320/360x12 on the Leg Press core card (4 sets vs 3 planned, top set 360 vs 300 planned). Leg Press Calf Push 3 sets x30 at the leg press weight (BONUS, superset with the leg press). Machine Chest Press 140/140/140x15 Medium (15 reps vs 12 planned). DB Step-Up 25/25/25x6 Medium (each leg). Wide-Grip Lat Pulldown 120/140x15 Medium (left arm, right arm, then both). Cable Pull-Through 43/48/53x12 Easy (NEW). Cable Y-Raise 13/13x15 Medium (NEW). Hanging Knee Raise 20/20x15 Medium (SUB for Reverse Crunch). Mobility finish done. Cable Woodchopper and Zone 2 cardio not logged.'},
 {id:'sess_1796153327897',date:'Tue, Dec 1, 2026',type:'UPPER FOCUS · 70/30',lifts:{bench:{sets:[{w:'135',r:'15',f:'Easy',done:true},{w:'185',r:'10',f:'Easy',done:true},{w:'225',r:'10',f:'Medium',done:true},{w:'225',r:'10',f:'Medium',done:true},{w:'225',r:'10',f:'Medium',done:true}],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[{w:'35',r:'15',f:'Easy',done:true},{w:'45',r:'15',f:'Easy',done:true},{w:'45',r:'15',f:'Easy',done:true}],note:'Seated DB shoulder press'},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Tue Dec 1 Upper Focus 70/30 — second session of Week 6, legs sore from Monday plus pickleball. Warm-up done. Barbell Bench Press 135x15 Easy, 185x10 Easy, 225/225/225x10 Medium on the Bench core card (5 sets vs 4 planned, top set 225 vs 175 planned). Seated DB Shoulder Press 35/45/45x15 Easy on the Shoulder core card (15 reps vs 10 planned). Rear Delt Machine 100/110/125x15 Medium (SUB for Barbell Bent-Over Row). Straight-Arm Cable Pulldown 58/58/65x12 Medium (NEW). Back Extensions 45/45x12 Medium (BONUS). Single-Leg Leg Extension 50/50x15 Medium (each leg). Seated Leg Curl 70/90x15 Easy (SUB for Lying Leg Curl). Suitcase Carry 65 lb KB 2 sets x25 yd each side Easy (2 sets vs 3 planned). Rotating Crunch 155/165x30 Easy (SUB for Cable Crunch). Treadmill Sprint Intervals 8 sets x20 sec Medium (SUB for Rower Intervals — 8-9 mph for 20 sec, 20 sec rest). Mobility finish done. EZ-Bar Curl and Cable Rope Triceps Pushdown not logged.'},
 {id:'pb_20261130',date:'Mon, Nov 30, 2026',type:'PICKLEBALL',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Pickleball 48 min · 205 cal · avg HR 109 · 3 sessions combined',pickleball:{min:48,cal:205,hr:109,bouts:[{min:17,cal:70,hr:107},{min:18,cal:69,hr:108},{min:13,cal:66,hr:114}],notes:[]}},
