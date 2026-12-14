@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-12.2">
+<meta name="app-version" content="2026-12-14.1">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -358,7 +358,8 @@ footer span{color:var(--gold);}
   <div style="max-width:760px;margin:18px auto 0;">
     <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:3px;color:var(--muted);margin-bottom:10px;">Choose Today's Plan</div>
     <select class="plan-dd" id="plan-dropdown" onchange="setPlan(this.value)">
-      <option value="sat-dec12-stress-reset-cardio-core-mobility" selected>🧘❤️ Fri Dec 11 · Stress Reset · Cardio + Core + Mobility · 90 Min</option>
+      <option value="mon-dec14-dynamic-lower-6040" selected>🦵⚡ Mon Dec 14 · Dynamic Lower Focus 60/40 · 60 Min</option>
+      <option value="sat-dec12-stress-reset-cardio-core-mobility">🧘❤️ Fri Dec 11 · Stress Reset · Cardio + Core + Mobility · 90 Min</option>
       <option value="tue-dec8-back-in-groove-lower-6040">🦵🔄 Tue Dec 8 · Back in the Groove · Lower Focus 60/40 · 70 Min</option>
       <option value="tue-dec1-upper-focus-7030">💪⚡ Tue Dec 1 · Upper Focus 70/30 · 60 Min</option>
       <option value="mon-nov30-dynamic-lower-7030">🦵⚡ Mon Nov 30 · Dynamic Lower Focus 70/30 · 70 Min</option>
@@ -443,7 +444,49 @@ footer span{color:var(--gold);}
   <!-- TUE DEC 1 UPPER FOCUS · 70/30 · 60 MIN -->
   <!-- TUE DEC 8 BACK IN THE GROOVE · LOWER FOCUS 60/40 · 70 MIN -->
   <!-- FRI DEC 11 STRESS RESET · CARDIO + CORE + MOBILITY · 90 MIN -->
-  <div class="plan-panel active" id="plan-sat-dec12-stress-reset-cardio-core-mobility">
+  <!-- MON DEC 14 DYNAMIC LOWER FOCUS · 60/40 · 60 MIN -->
+  <div class="plan-panel active" id="plan-mon-dec14-dynamic-lower-6040">
+    <h2 style="color:#00d4ff;margin:0 0 10px 0;">🦵⚡ Monday, December 14 — Dynamic Lower Focus</h2>
+    <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">60% Lower · 40% Upper · 60 Minutes · Power + New Lifts + Core + Conditioning + Mobility</p>
+    <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">All-new lifts today. Front squat at about 65% of your back squat — it feels much heavier, so keep the reps crisp. Log Front Squat on the Squat card, B-Stance RDL on the RDL card and Meadows Row on the Row card. Short on time? Do 1 round of Copenhagen plank and 3 sled lengths. Knees or ankles cranky? Swap skater jumps for lateral band walks, 3 × 12 each way.</p>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Warm-up</div><div class="ph-time">0–7 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Air Bike + Dynamic Prime <span class="xp-badge">+10 XP</span></div><div class="ex-detail">Air bike 4 min easy | Hip airplanes ×5 each side (hold a rack) | Lateral lunge shifts ×6 each side | Band pull-aparts ×15 | Pogo hops 2 × 15</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span><span class="tag t-mobility">Mobility</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>⚡</span><div class="ph-name">Superset A — Power + Squat</div><div class="ph-time">7–21 min</div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Skater Jumps — 3 × 6 each side <span class="xp-badge">+30 XP</span></div><div class="ex-detail"><strong>NEW</strong> | Stick each landing for a second</div><div class="ex-tags"><span class="tag t-lower">Lower</span><span class="tag t-cardio">Cardio</span></div></div></div>
+      <div class="ex" data-xp="50" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Barbell Front Squat — 4 × 6 <span class="xp-badge">+50 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 135 → 155 → 175 → 175 | Elbows high, chest tall | Log on the Squat card</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🏋️</span><div class="ph-name">Tri-Set B — Hinge + Row</div><div class="ph-time">21–35 min</div></div>
+      <div class="ex" data-xp="45" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">B-Stance (Kickstand) DB RDL — 3 × 8 each leg <span class="xp-badge">+45 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 45 → 55 → 60 lb each hand | Front foot does the work, back toes for balance | Log on the RDL card</div><div class="ex-tags"><span class="tag t-lower">Lower</span><span class="tag t-mobility">Mobility</span></div></div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">45° Hyperextension with Plate — 3 × 12 <span class="xp-badge">+30 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 25 → 35 → 45 | Round down, squeeze the glutes to come up</div><div class="ex-tags"><span class="tag t-lower">Lower</span><span class="tag t-core">Core</span></div></div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Meadows Row (Landmine) — 3 × 10 each arm <span class="xp-badge">+40 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 45 → 70 → 70 in plates | Log on the Row card</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🎯</span><div class="ph-name">Superset C — Single Leg + Press</div><div class="ph-time">35–44 min</div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Landmine Reverse Lunge — 3 × 8 each leg <span class="xp-badge">+40 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 45 → 70 → 70 | Bar end held at the chest</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Half-Kneeling Landmine Press — 3 × 10 each arm <span class="xp-badge">+35 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 25 → 35 → 45 in plates | Ribs down, press up and forward</div><div class="ex-tags"><span class="tag t-upper">Upper</span><span class="tag t-shoulder">Shoulder</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Superset D — Core + Lats</div><div class="ph-time">44–50 min</div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Copenhagen Plank — 2 × 20 sec each side <span class="xp-badge">+30 XP</span></div><div class="ex-detail"><strong>NEW</strong> | Bend the top knee to make it easier</div><div class="ex-tags"><span class="tag t-core">Core</span><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">DB Pullover — 3 × 12 <span class="xp-badge">+30 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 40 → 50 → 55 | Long stretch over the bench</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>❤️</span><div class="ph-name">Conditioning</div><div class="ph-time">50–55 min</div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Sled Push — 4 lengths <span class="xp-badge">+35 XP</span></div><div class="ex-detail">Moderate weight, fast feet, walk back to rest | No sled? Air bike 5 × 20 sec hard / 40 sec easy</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span><span class="tag t-lower">Lower</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🧘</span><div class="ph-name">Mobility Finish</div><div class="ph-time">55–60 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Mobility Finish <span class="xp-badge">+10 XP</span></div><div class="ex-detail">Frog stretch 45 sec | Half-kneeling hip flexor stretch 45 sec each side | Lat stretch on a rack 30 sec each side | Pigeon pose 45 sec each side</div><div class="ex-tags"><span class="tag t-flexibility">Flexibility</span></div></div></div>
+    </div>
+
+    <p style="text-align:center;color:#00d4ff;margin-top:15px;font-weight:bold;font-size:1.1em;">🦵⚡ NEW LIFTS, SAME MISSION. LET'S BE GREAT, PAPPASITO! 👑</p>
+  </div>
+
+  <div class="plan-panel" id="plan-sat-dec12-stress-reset-cardio-core-mobility">
     <h2 style="color:#00d4ff;margin:0 0 10px 0;">🧘❤️ Friday, December 11 — Stress Reset</h2>
     <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">Cardio + Core + Mobility · 80–90 Minutes · 45–60 Min Treadmill + 30 Min Core &amp; Mobility</p>
     <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">A day to blow off stress and leave feeling lighter, not wrecked. Keep the treadmill conversational, around 120–135 HR, with nasal breathing when you can and no holding the rails. Doing 45 minutes total? Skip the second climb. Nothing today goes on a core lift card; log everything in Quick Log.</p>
@@ -3470,7 +3513,7 @@ var ctrs={};for(var i=0;i<LIFTS.length;i++)ctrs[LIFTS[i]]=0;
 var logType='LEG DAY';
 var histFilt='all';
 var autoT=null;
-var currentPlan='sat-dec12-stress-reset-cardio-core-mobility';
+var currentPlan='mon-dec14-dynamic-lower-6040';
 var _currentSessId=null;
 
 // S() and L() defined earlier (before HARDCODED_XP init)
@@ -3533,6 +3576,7 @@ function syncLogType(){
 // Maps each plan ID to the session type that should auto-fill on the Log tab
 // Non-standard exercises per plan — auto-populated into Quick Log (names pre-filled, fully editable)
 var PLAN_QUICK_EXERCISES={
+  'mon-dec14-dynamic-lower-6040':['Skater Jumps','Barbell Front Squat','B-Stance DB RDL','45° Hyperextension','Meadows Row','Landmine Reverse Lunge','Half-Kneeling Landmine Press','Copenhagen Plank','DB Pullover','Sled Push'],
   'sat-dec12-stress-reset-cardio-core-mobility':['Treadmill Incline Walk','Dead Bug','Cable Woodchopper','Bird Dog','Side Plank'],
   'tue-dec8-back-in-groove-lower-6040':['Leg Press','Machine Chest Press','DB Step-Up','Wide-Grip Lat Pulldown','Cable Pull-Through','Cable Y-Raise','Cable Woodchopper','Reverse Crunch','Zone 2 Cardio'],
   'tue-dec1-upper-focus-7030':['Barbell Bench Press','Barbell Bent-Over Row','Seated DB Shoulder Press','Straight-Arm Cable Pulldown','EZ-Bar Curl','Cable Rope Triceps Pushdown','Leg Extension','Lying Leg Curl','Suitcase Carry','Cable Crunch','Rower Intervals'],
@@ -3788,6 +3832,7 @@ var PLAN_QUICK_EXERCISES={
 };
 
 var PLAN_TYPES={
+  'mon-dec14-dynamic-lower-6040':'DYNAMIC LOWER FOCUS · 60/40',
   'sat-dec12-stress-reset-cardio-core-mobility':'STRESS RESET · CARDIO + CORE + MOBILITY',
   'tue-dec8-back-in-groove-lower-6040':'BACK IN THE GROOVE · LOWER FOCUS · 60/40',
   'tue-dec1-upper-focus-7030':'UPPER FOCUS · 70/30',
