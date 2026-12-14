@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-14.1">
+<meta name="app-version" content="2026-12-14.2">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -3526,7 +3526,7 @@ function getAllSessions(){
   for(var i=0;i<savedSessions.length;i++){
     var found=false;
     for(var j=0;j<HARDCODED_SESSIONS.length;j++){
-      if(HARDCODED_SESSIONS[j].id===savedSessions[i].id){found=true;break;}
+      if(HARDCODED_SESSIONS[j].id===savedSessions[i].id&&HARDCODED_SESSIONS[j].date===savedSessions[i].date){found=true;break;}
     }
     if(!found)combined.push(savedSessions[i]);
   }
@@ -4321,6 +4321,15 @@ function saveSession(){
   var dateVal=dv?dv.value:'';
   var d=dateVal?new Date(dateVal+'T12:00:00'):new Date();
   var dateStr=d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
+  // The draft keeps the last session id across app restarts. If that id belongs to a session
+  // from a different day, start a fresh one so today's save doesn't overwrite (and hide behind)
+  // an older session that is already embedded in the app.
+  if(_currentSessId){
+    var prevS=(L(SK)||{sessions:[]}).sessions||[],prevDate=null;
+    for(var ps=0;ps<prevS.length&&prevDate===null;ps++)if(prevS[ps].id===_currentSessId)prevDate=prevS[ps].date;
+    for(var ph=0;ph<HARDCODED_SESSIONS.length&&prevDate===null;ph++)if(HARDCODED_SESSIONS[ph].id===_currentSessId)prevDate=HARDCODED_SESSIONS[ph].date;
+    if(prevDate!==null&&prevDate!==dateStr)_currentSessId=null;
+  }
 
   var lifts={};var hasData=false;
   for(var l=0;l<LIFTS.length;l++){
@@ -4912,13 +4921,13 @@ function getNewSessions(){
   var byId={},byKey={};
   for(var i=0;i<HARDCODED_SESSIONS.length;i++){
     var h=HARDCODED_SESSIONS[i];
-    byId[h.id]=1;
+    byId[h.id]=h.date||'';
     byKey[(h.date||'')+'|'+(h.type||'')]=1;
   }
   var out=[];
   for(var j=0;j<savedSessions.length;j++){
     var s=savedSessions[j];
-    if(byId[s.id])continue;                                   // same id, already embedded
+    if(byId[s.id]!==undefined&&byId[s.id]===(s.date||''))continue; // same id and day, already embedded
     if(byKey[(s.date||'')+'|'+(s.type||'')])continue;         // same day+type, already embedded
     out.push(s);
   }
