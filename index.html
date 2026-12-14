@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-14.2">
+<meta name="app-version" content="2026-12-14.3">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -3420,7 +3420,7 @@ function L(k){try{var r=localStorage.getItem(k);return r?JSON.parse(r):null;}cat
 // ═══════ HARDCODED XP BASELINE (persists through iOS wipes) ═══════
 // This is your earned XP from completed sessions, baked into the file forever.
 // Updated after each session by Claude.
-var HARDCODED_XP = 21460;      // Synced Dec 8, 2026 to the phone's XP after the Dec 8 session (21,460, LVL 7 LEGACY BUILDER, 3,540 to LVL 8)
+var HARDCODED_XP = 21880;      // Synced Dec 14, 2026 to the phone's XP after the Dec 14 session (21,880, LVL 7 LEGACY BUILDER, 3,120 to LVL 8)
 var HARDCODED_DIAMONDS = 160;  // 32 completed sessions x 5 diamonds each
 
 // Early init: ensure XP floor is written to localStorage before any UI renders
@@ -3450,6 +3450,7 @@ var LEVELS=[
 // ═══════ END LEVEL SYSTEM ═══════
 
 var HARDCODED_SESSIONS=[
+{id:'sess_1797054431516',date:'Mon, Dec 14, 2026',type:'DYNAMIC LOWER FOCUS · 60/40',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[{w:'115',r:'6',f:'Easy',done:true},{w:'115',r:'6',f:'Easy',done:true},{w:'115',r:'6',f:'Medium',done:true}],note:'Smith machine SL Barbell RDL'},hipthrust:{sets:[],note:''},squat:{sets:[{w:'135',r:'6',f:'Easy',done:true},{w:'155',r:'6',f:'Easy',done:true},{w:'185',r:'6',f:'Medium',done:true},{w:'185',r:'6',f:'Medium',done:true}],note:'Front squat'}},notes:'Mon Dec 14 Dynamic Lower Focus 60/40 — Week 8, all-new lifts. Barbell Front Squat 135/155/185/185x6 on the Squat core card (NEW, top set 185 vs 175 planned). Smith Machine Single-Leg RDL 115/115/115x6 on the RDL core card (NEW, SUB for B-Stance DB RDL, each leg). Skater Jumps 30/30/30x6 Easy (NEW, each side). 45° Hyperextension with Plate 40/40/40x10 Medium (NEW). Meadows Row 45/55/65x10 Easy (NEW, each arm). Landmine Reverse Lunge 45/55/65x8 Easy (NEW, each leg). Half-Kneeling Cable Pulldown 63/68/73x12 Medium (SUB for Half-Kneeling Landmine Press and DB Pullover). Copenhagen Plank 2 sets x20 sec each side Hard (NEW). KB Standing Side Bends 35/35/50x15 Easy (BONUS). Kneeling Torso Rotation Machine 100/130/145x15 Easy (BONUS). Sled Push 140 lb 3 sets x20 yd Medium (NEW, 3 lengths vs 4 planned). Cool-down stretch plus massage chair (SUB for Mobility Finish). Warm-up not logged.'},
 {id:'sess_1797054431516',date:'Fri, Dec 11, 2026',type:'STRESS RESET · CARDIO + CORE + MOBILITY',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Fri Dec 11 Stress Reset — cardio and recovery day to blow off stress. Treadmill circuit done: 5 min warm-up walk, First Climb 15 min split into 5 min forward incline walk, 5 min backward incline walk and 5 min jog (MODIFIED), 5 min ease-off walk, Second Climb 15 min with the same forward/backward/jog split (MODIFIED), 5 min cool-down walk. Massage chair recovery about 30 min (BONUS). Mobility flow, core circuit (Dead Bug, Cable Woodchopper, Bird Dog, Side Plank) and stretch + box breathing not done.'},
 {id:'pb_20261209',date:'Wed, Dec 9, 2026',type:'PICKLEBALL',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Pickleball 162 min · 606 cal · avg HR 110 · 2 sessions combined',pickleball:{min:162,cal:606,hr:110,bouts:[{min:120,cal:464,hr:111},{min:42,cal:142,hr:108}],notes:[]}},
 {id:'sess_1796752073036',date:'Tue, Dec 8, 2026',type:'BACK IN THE GROOVE · LOWER FOCUS · 60/40',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[{w:'230',r:'12',f:'Easy',done:true},{w:'270',r:'12',f:'Easy',done:true},{w:'320',r:'12',f:'Easy',done:true},{w:'360',r:'12',f:'Medium',done:true}],note:'Superset w/ calf push 3x30 (same weight as leg press)'},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Tue Dec 8 Back in the Groove Lower Focus 60/40 — first session back after a few days off sick, Week 7. Incline walk and mobility flow done. Leg Press 230/270/320/360x12 on the Leg Press core card (4 sets vs 3 planned, top set 360 vs 300 planned). Leg Press Calf Push 3 sets x30 at the leg press weight (BONUS, superset with the leg press). Machine Chest Press 140/140/140x15 Medium (15 reps vs 12 planned). DB Step-Up 25/25/25x6 Medium (each leg). Wide-Grip Lat Pulldown 120/140x15 Medium (left arm, right arm, then both). Cable Pull-Through 43/48/53x12 Easy (NEW). Cable Y-Raise 13/13x15 Medium (NEW). Hanging Knee Raise 20/20x15 Medium (SUB for Reverse Crunch). Mobility finish done. Cable Woodchopper and Zone 2 cardio not logged.'},
@@ -3519,16 +3520,23 @@ var _currentSessId=null;
 // S() and L() defined earlier (before HARDCODED_XP init)
 function D(k){try{localStorage.removeItem(k);}catch(e){}}
 
+// A saved session is already embedded when an embedded session has the same id and either the same
+// date (normal case) or the same type (a session embedded under its workout date rather than its save date).
+// The same id with a different date and type is a different workout that reused an old id.
+function isEmbedded(s){
+  for(var j=0;j<HARDCODED_SESSIONS.length;j++){
+    var h=HARDCODED_SESSIONS[j];
+    if(h.id===s.id&&(h.date===s.date||h.type===s.type))return true;
+  }
+  return false;
+}
+
 function getAllSessions(){
   var saved=L(SK)||{sessions:[]};
   var savedSessions=saved.sessions||[];
   var combined=[].concat(HARDCODED_SESSIONS);
   for(var i=0;i<savedSessions.length;i++){
-    var found=false;
-    for(var j=0;j<HARDCODED_SESSIONS.length;j++){
-      if(HARDCODED_SESSIONS[j].id===savedSessions[i].id&&HARDCODED_SESSIONS[j].date===savedSessions[i].date){found=true;break;}
-    }
-    if(!found)combined.push(savedSessions[i]);
+    if(!isEmbedded(savedSessions[i]))combined.push(savedSessions[i]);
   }
   // Dedup by date+type — keep the entry with the most logged content
   function score(s){
@@ -4918,16 +4926,15 @@ function clearHist(){
 function getNewSessions(){
   var saved=L(SK)||{sessions:[]};
   var savedSessions=saved.sessions||[];
-  var byId={},byKey={};
+  var byKey={};
   for(var i=0;i<HARDCODED_SESSIONS.length;i++){
     var h=HARDCODED_SESSIONS[i];
-    byId[h.id]=h.date||'';
     byKey[(h.date||'')+'|'+(h.type||'')]=1;
   }
   var out=[];
   for(var j=0;j<savedSessions.length;j++){
     var s=savedSessions[j];
-    if(byId[s.id]!==undefined&&byId[s.id]===(s.date||''))continue; // same id and day, already embedded
+    if(isEmbedded(s))continue;                                // already embedded
     if(byKey[(s.date||'')+'|'+(s.type||'')])continue;         // same day+type, already embedded
     out.push(s);
   }
