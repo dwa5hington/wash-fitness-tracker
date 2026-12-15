@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-14.3">
+<meta name="app-version" content="2026-12-15.1">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -3420,8 +3420,8 @@ function L(k){try{var r=localStorage.getItem(k);return r?JSON.parse(r):null;}cat
 // ═══════ HARDCODED XP BASELINE (persists through iOS wipes) ═══════
 // This is your earned XP from completed sessions, baked into the file forever.
 // Updated after each session by Claude.
-var HARDCODED_XP = 21880;      // Synced Dec 14, 2026 to the phone's XP after the Dec 14 session (21,880, LVL 7 LEGACY BUILDER, 3,120 to LVL 8)
-var HARDCODED_DIAMONDS = 160;  // 32 completed sessions x 5 diamonds each
+var HARDCODED_XP = 22310;      // Synced Dec 15, 2026 to the phone's XP before the phone switch (22,310, LVL 7 LEGACY BUILDER, 2,690 to LVL 8)
+var HARDCODED_DIAMONDS = 310;  // Synced Dec 15, 2026 to the phone's diamonds before the phone switch
 
 // Early init: ensure XP floor is written to localStorage before any UI renders
 try{
@@ -3450,6 +3450,7 @@ var LEVELS=[
 // ═══════ END LEVEL SYSTEM ═══════
 
 var HARDCODED_SESSIONS=[
+{id:'pb_20261214',date:'Mon, Dec 14, 2026',type:'PICKLEBALL',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Pickleball 191 min · 1140 cal · avg HR 121 · 2 sessions combined — Doubles at Elite',pickleball:{min:191,cal:1140,hr:121,bouts:[{min:16,cal:106,hr:124},{min:175,cal:1034,hr:121}],notes:['Doubles at Elite']}},
 {id:'sess_1797054431516',date:'Mon, Dec 14, 2026',type:'DYNAMIC LOWER FOCUS · 60/40',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[{w:'115',r:'6',f:'Easy',done:true},{w:'115',r:'6',f:'Easy',done:true},{w:'115',r:'6',f:'Medium',done:true}],note:'Smith machine SL Barbell RDL'},hipthrust:{sets:[],note:''},squat:{sets:[{w:'135',r:'6',f:'Easy',done:true},{w:'155',r:'6',f:'Easy',done:true},{w:'185',r:'6',f:'Medium',done:true},{w:'185',r:'6',f:'Medium',done:true}],note:'Front squat'}},notes:'Mon Dec 14 Dynamic Lower Focus 60/40 — Week 8, all-new lifts. Barbell Front Squat 135/155/185/185x6 on the Squat core card (NEW, top set 185 vs 175 planned). Smith Machine Single-Leg RDL 115/115/115x6 on the RDL core card (NEW, SUB for B-Stance DB RDL, each leg). Skater Jumps 30/30/30x6 Easy (NEW, each side). 45° Hyperextension with Plate 40/40/40x10 Medium (NEW). Meadows Row 45/55/65x10 Easy (NEW, each arm). Landmine Reverse Lunge 45/55/65x8 Easy (NEW, each leg). Half-Kneeling Cable Pulldown 63/68/73x12 Medium (SUB for Half-Kneeling Landmine Press and DB Pullover). Copenhagen Plank 2 sets x20 sec each side Hard (NEW). KB Standing Side Bends 35/35/50x15 Easy (BONUS). Kneeling Torso Rotation Machine 100/130/145x15 Easy (BONUS). Sled Push 140 lb 3 sets x20 yd Medium (NEW, 3 lengths vs 4 planned). Cool-down stretch plus massage chair (SUB for Mobility Finish). Warm-up not logged.'},
 {id:'sess_1797054431516',date:'Fri, Dec 11, 2026',type:'STRESS RESET · CARDIO + CORE + MOBILITY',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Fri Dec 11 Stress Reset — cardio and recovery day to blow off stress. Treadmill circuit done: 5 min warm-up walk, First Climb 15 min split into 5 min forward incline walk, 5 min backward incline walk and 5 min jog (MODIFIED), 5 min ease-off walk, Second Climb 15 min with the same forward/backward/jog split (MODIFIED), 5 min cool-down walk. Massage chair recovery about 30 min (BONUS). Mobility flow, core circuit (Dead Bug, Cable Woodchopper, Bird Dog, Side Plank) and stretch + box breathing not done.'},
 {id:'pb_20261209',date:'Wed, Dec 9, 2026',type:'PICKLEBALL',lifts:{bench:{sets:[],note:''},pullup:{sets:[],note:''},row:{sets:[],note:''},shoulder:{sets:[],note:''},legpress:{sets:[],note:''},bss:{sets:[],note:''},rdl:{sets:[],note:''},hipthrust:{sets:[],note:''},squat:{sets:[],note:''}},notes:'Pickleball 162 min · 606 cal · avg HR 110 · 2 sessions combined',pickleball:{min:162,cal:606,hr:110,bouts:[{min:120,cal:464,hr:111},{min:42,cal:142,hr:108}],notes:[]}},
