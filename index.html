@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-17.2">
+<meta name="app-version" content="2026-12-18.1">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -358,7 +358,8 @@ footer span{color:var(--gold);}
   <div style="max-width:760px;margin:18px auto 0;">
     <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:3px;color:var(--muted);margin-bottom:10px;">Choose Today's Plan</div>
     <select class="plan-dd" id="plan-dropdown" onchange="setPlan(this.value)">
-      <option value="thu-dec17-upper-pump-pickleball-primer" selected>💪🏓 Wed Dec 16 · Upper Pump + Pickleball Primer · 45 Min</option>
+      <option value="fri-dec18-full-body-express" selected>⚡💪 Fri Dec 18 · Full Body Express · 60 Min</option>
+      <option value="thu-dec17-upper-pump-pickleball-primer">💪🏓 Wed Dec 16 · Upper Pump + Pickleball Primer · 45 Min</option>
       <option value="mon-dec14-dynamic-lower-6040">🦵⚡ Mon Dec 14 · Dynamic Lower Focus 60/40 · 60 Min</option>
       <option value="sat-dec12-stress-reset-cardio-core-mobility">🧘❤️ Fri Dec 11 · Stress Reset · Cardio + Core + Mobility · 90 Min</option>
       <option value="tue-dec8-back-in-groove-lower-6040">🦵🔄 Tue Dec 8 · Back in the Groove · Lower Focus 60/40 · 70 Min</option>
@@ -447,7 +448,48 @@ footer span{color:var(--gold);}
   <!-- FRI DEC 11 STRESS RESET · CARDIO + CORE + MOBILITY · 90 MIN -->
   <!-- MON DEC 14 DYNAMIC LOWER FOCUS · 60/40 · 60 MIN -->
   <!-- WED DEC 16 UPPER PUMP + PICKLEBALL PRIMER · 45 MIN -->
-  <div class="plan-panel active" id="plan-thu-dec17-upper-pump-pickleball-primer">
+  <!-- FRI DEC 18 FULL BODY EXPRESS · 60 MIN -->
+  <div class="plan-panel active" id="plan-fri-dec18-full-body-express">
+    <h2 style="color:#00d4ff;margin:0 0 10px 0;">⚡💪 Friday, December 18 — Full Body Express</h2>
+    <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">Full Body · 60 Minutes · Supersets + Core + Finisher + Mobility</p>
+    <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">Fast and efficient: 45–60 sec rest between sets, nothing repeated from this week. Smith machine bars can weigh 15–25 lb less than a normal bar, so go by feel. Log Smith Squat on the Squat card, Incline Smith Press on the Bench card, Single-Leg Hip Thrust on the Hip Thrust card and the cable row on the Row card. Short on time? Do 1 round of walking lunges and 4 rounds of battle ropes.</p>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Warm-up</div><div class="ph-time">0–6 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Air Bike + Full Body Prime <span class="xp-badge">+10 XP</span></div><div class="ex-detail">Air bike 3 min easy | Inchworm to World's Greatest Stretch ×4 | Band pull-aparts ×15 | Glute bridge ×12</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span><span class="tag t-mobility">Mobility</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🦵</span><div class="ph-name">Superset A — Squat + Push</div><div class="ph-time">6–20 min</div></div>
+      <div class="ex" data-xp="50" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Smith Machine Squat — 4 × 8 <span class="xp-badge">+50 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 135 → 155 → 175 → 175 | Feet slightly forward, full depth | Log on the Squat card</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="45" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Incline Smith Press — 3 × 10 <span class="xp-badge">+45 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 115 → 135 → 135 | Log on the Bench card</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🏋️</span><div class="ph-name">Superset B — Glutes + Back</div><div class="ph-time">20–32 min</div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Single-Leg DB Hip Thrust — 3 × 10 each leg <span class="xp-badge">+40 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 25 → 35 → 35 lb | 1-sec squeeze at the top | Log on the Hip Thrust card</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Half-Kneeling Single-Arm Cable Row — 3 × 12 each arm <span class="xp-badge">+40 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 40 → 45 → 50 | Log on the Row card</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🎯</span><div class="ph-name">Superset C — Legs + Shoulders</div><div class="ph-time">32–42 min</div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">DB Walking Lunge — 2 × 12 each leg <span class="xp-badge">+35 XP</span></div><div class="ex-detail">30 → 35 lb each hand</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Half-Kneeling Single-Arm DB Press — 3 × 10 each arm <span class="xp-badge">+35 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 35 → 40 → 45 | Ribs down, core tight</div><div class="ex-tags"><span class="tag t-upper">Upper</span><span class="tag t-shoulder">Shoulder</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Core</div><div class="ph-time">42–50 min</div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Ab Wheel Rollout — 3 × 10 <span class="xp-badge">+30 XP</span></div><div class="ex-detail">Ribs down, no low-back sag</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Farmer Carry — 3 × 40 yd <span class="xp-badge">+30 XP</span></div><div class="ex-detail">60 → 70 → 70 lb each hand | Tall posture</div><div class="ex-tags"><span class="tag t-core">Core</span><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>❤️</span><div class="ph-name">Finisher</div><div class="ph-time">50–55 min</div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Battle Ropes — 6 × 20 sec <span class="xp-badge">+35 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 20 sec on / 40 sec off, alternating waves | No ropes? Rower 6 × 20 sec hard / 40 sec easy</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🧘</span><div class="ph-name">Mobility Finish</div><div class="ph-time">55–60 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Mobility Finish <span class="xp-badge">+10 XP</span></div><div class="ex-detail">Couch stretch 45 sec each side | Thread-the-needle ×6 each side | Pigeon pose 45 sec each side | Child's pose 45 sec</div><div class="ex-tags"><span class="tag t-flexibility">Flexibility</span></div></div></div>
+    </div>
+
+    <p style="text-align:center;color:#00d4ff;margin-top:15px;font-weight:bold;font-size:1.1em;">⚡💪 FAST, EFFICIENT, LOCKED IN. LET'S BE GREAT, PAPPASITO! 👑</p>
+  </div>
+
+  <div class="plan-panel" id="plan-thu-dec17-upper-pump-pickleball-primer">
     <h2 style="color:#00d4ff;margin:0 0 10px 0;">💪🏓 Wednesday, December 16 — Upper Pump + Pickleball Primer</h2>
     <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">Upper Pump · Light Leg Primer · 45 Minutes · Supersets + Core + Mobility</p>
     <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">Quick pump before pickleball tonight. Moderate weight, higher reps, 45–60 sec rest, stop 1–2 reps short of failure. The leg primer only wakes the legs up, so keep it light. Nothing today goes on a core lift card; log it all in Quick Log. Short on time? Drop the third round of the arm superset. Warm up again with shuffles and dinks before your first game.</p>
@@ -3557,7 +3599,7 @@ var ctrs={};for(var i=0;i<LIFTS.length;i++)ctrs[LIFTS[i]]=0;
 var logType='LEG DAY';
 var histFilt='all';
 var autoT=null;
-var currentPlan='thu-dec17-upper-pump-pickleball-primer';
+var currentPlan='fri-dec18-full-body-express';
 var _currentSessId=null;
 
 // S() and L() defined earlier (before HARDCODED_XP init)
@@ -3627,6 +3669,7 @@ function syncLogType(){
 // Maps each plan ID to the session type that should auto-fill on the Log tab
 // Non-standard exercises per plan — auto-populated into Quick Log (names pre-filled, fully editable)
 var PLAN_QUICK_EXERCISES={
+  'fri-dec18-full-body-express':['Smith Machine Squat','Incline Smith Press','Single-Leg DB Hip Thrust','Half-Kneeling Single-Arm Cable Row','DB Walking Lunge','Half-Kneeling Single-Arm DB Press','Ab Wheel Rollout','Farmer Carry','Battle Ropes'],
   'thu-dec17-upper-pump-pickleball-primer':['Cable Crossover','Chest-Supported T-Bar Row','Machine Shoulder Press','DB Lateral Raise','Incline DB Curl','Overhead Cable Triceps Extension','Banded Lateral Walk','Reverse Lunge to Knee Drive','Half-Kneeling Cable Lift'],
   'mon-dec14-dynamic-lower-6040':['Skater Jumps','Barbell Front Squat','B-Stance DB RDL','45° Hyperextension','Meadows Row','Landmine Reverse Lunge','Half-Kneeling Landmine Press','Copenhagen Plank','DB Pullover','Sled Push'],
   'sat-dec12-stress-reset-cardio-core-mobility':['Treadmill Incline Walk','Dead Bug','Cable Woodchopper','Bird Dog','Side Plank'],
@@ -3884,6 +3927,7 @@ var PLAN_QUICK_EXERCISES={
 };
 
 var PLAN_TYPES={
+  'fri-dec18-full-body-express':'FULL BODY EXPRESS',
   'thu-dec17-upper-pump-pickleball-primer':'UPPER PUMP + PICKLEBALL PRIMER',
   'mon-dec14-dynamic-lower-6040':'DYNAMIC LOWER FOCUS · 60/40',
   'sat-dec12-stress-reset-cardio-core-mobility':'STRESS RESET · CARDIO + CORE + MOBILITY',
