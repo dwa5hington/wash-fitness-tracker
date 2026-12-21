@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-18.2">
+<meta name="app-version" content="2026-12-21.1">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -358,7 +358,8 @@ footer span{color:var(--gold);}
   <div style="max-width:760px;margin:18px auto 0;">
     <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:3px;color:var(--muted);margin-bottom:10px;">Choose Today's Plan</div>
     <select class="plan-dd" id="plan-dropdown" onchange="setPlan(this.value)">
-      <option value="fri-dec18-full-body-express" selected>⚡💪 Fri Dec 18 · Full Body Express · 60 Min</option>
+      <option value="mon-dec21-dynamic-lower-6040-new-lifts" selected>🦵⚡ Mon Dec 21 · Dynamic Lower 60/40 · New Lifts · 60 Min</option>
+      <option value="fri-dec18-full-body-express">⚡💪 Fri Dec 18 · Full Body Express · 60 Min</option>
       <option value="thu-dec17-upper-pump-pickleball-primer">💪🏓 Wed Dec 16 · Upper Pump + Pickleball Primer · 45 Min</option>
       <option value="mon-dec14-dynamic-lower-6040">🦵⚡ Mon Dec 14 · Dynamic Lower Focus 60/40 · 60 Min</option>
       <option value="sat-dec12-stress-reset-cardio-core-mobility">🧘❤️ Fri Dec 11 · Stress Reset · Cardio + Core + Mobility · 90 Min</option>
@@ -449,7 +450,49 @@ footer span{color:var(--gold);}
   <!-- MON DEC 14 DYNAMIC LOWER FOCUS · 60/40 · 60 MIN -->
   <!-- WED DEC 16 UPPER PUMP + PICKLEBALL PRIMER · 45 MIN -->
   <!-- FRI DEC 18 FULL BODY EXPRESS · 60 MIN -->
-  <div class="plan-panel active" id="plan-fri-dec18-full-body-express">
+  <!-- MON DEC 21 DYNAMIC LOWER 60/40 · NEW LIFTS · 60 MIN -->
+  <div class="plan-panel active" id="plan-mon-dec21-dynamic-lower-6040-new-lifts">
+    <h2 style="color:#00d4ff;margin:0 0 10px 0;">🦵⚡ Monday, December 21 — Dynamic Lower · New Lifts</h2>
+    <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">60% Lower · 40% Upper · 60 Minutes · Power + New Lifts + Core + Cardio + Mobility</p>
+    <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">Lifts you haven't done recently. Zercher squats feel heavy fast, so keep the reps crisp. Log Zercher Squat on the Squat card, Snatch-Grip RDL on the RDL card, Single-Arm DB Bench on the Bench card and Inverted Row on the Row card. No Nordic setup? Do seated leg curls, 3 × 12.</p>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Warm-up</div><div class="ph-time">0–7 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Air Bike + Lower Prime <span class="xp-badge">+10 XP</span></div><div class="ex-detail">Air bike 3 min easy | Deep squat prying hold 30 sec | Banded lateral walk ×10 each way | Hip airplanes ×5 each side | Band pull-aparts ×15</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span><span class="tag t-mobility">Mobility</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>⚡</span><div class="ph-name">Superset A — Power + Squat</div><div class="ph-time">7–21 min</div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Broad Jump — 3 × 4 <span class="xp-badge">+30 XP</span></div><div class="ex-detail"><strong>NEW</strong> | Stick each landing, walk back</div><div class="ex-tags"><span class="tag t-lower">Lower</span><span class="tag t-cardio">Cardio</span></div></div></div>
+      <div class="ex" data-xp="50" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Barbell Zercher Squat — 4 × 6 <span class="xp-badge">+50 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 95 → 115 → 135 → 135 | Bar in the crook of the elbows, chest tall | Log on the Squat card</div><div class="ex-tags"><span class="tag t-lower">Lower</span><span class="tag t-core">Core</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🏋️</span><div class="ph-name">Superset B — Hinge + Push</div><div class="ph-time">21–33 min</div></div>
+      <div class="ex" data-xp="45" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Snatch-Grip RDL — 3 × 8 <span class="xp-badge">+45 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 95 → 115 → 135 | Wide grip, long hamstring stretch | Log on the RDL card</div><div class="ex-tags"><span class="tag t-lower">Lower</span><span class="tag t-mobility">Mobility</span></div></div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Single-Arm DB Bench Press — 3 × 10 each arm <span class="xp-badge">+40 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 50 → 55 → 60 | Core fights the rotation | Log on the Bench card</div><div class="ex-tags"><span class="tag t-upper">Upper</span><span class="tag t-core">Core</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🎯</span><div class="ph-name">Superset C — Single Leg + Pull</div><div class="ph-time">33–43 min</div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">DB Curtsy Lunge — 3 × 8 each leg <span class="xp-badge">+40 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 25 → 30 → 35 lb each hand</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Smith Machine Inverted Row — 3 × 10 <span class="xp-badge">+40 XP</span></div><div class="ex-detail"><strong>NEW</strong> | Bodyweight, bar at hip height | Log on the Row card</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>💪</span><div class="ph-name">Superset D — Hamstrings + Shoulders</div><div class="ph-time">43–49 min</div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Nordic Hamstring Curl Negatives — 3 × 5 <span class="xp-badge">+35 XP</span></div><div class="ex-detail"><strong>NEW</strong> | Lower for 3–5 sec, push back up with your hands | No setup? Seated leg curl 3 × 12</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Prone Incline Y-Raise — 2 × 12 <span class="xp-badge">+25 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 10 → 12 lb</div><div class="ex-tags"><span class="tag t-upper">Upper</span><span class="tag t-shoulder">Shoulder</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Core + Cardio</div><div class="ph-time">49–56 min</div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Hollow Body Hold — 3 × 30 sec <span class="xp-badge">+25 XP</span></div><div class="ex-detail"><strong>NEW</strong> | Low back pressed down</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+      <div class="ex" data-xp="35" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Air Bike Tabata — 8 × 20 sec <span class="xp-badge">+35 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 20 sec hard / 10 sec easy</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🧘</span><div class="ph-name">Mobility Finish</div><div class="ph-time">56–60 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Mobility Finish <span class="xp-badge">+10 XP</span></div><div class="ex-detail">Couch stretch 45 sec each side | 90/90 hip switches ×6 each side | Lat stretch on a rack 30 sec each side</div><div class="ex-tags"><span class="tag t-flexibility">Flexibility</span></div></div></div>
+    </div>
+
+    <p style="text-align:center;color:#00d4ff;margin-top:15px;font-weight:bold;font-size:1.1em;">🦵⚡ NEW LIFTS, NEW WEEK. LET'S BE GREAT, PAPPASITO! 👑</p>
+  </div>
+
+  <div class="plan-panel" id="plan-fri-dec18-full-body-express">
     <h2 style="color:#00d4ff;margin:0 0 10px 0;">⚡💪 Friday, December 18 — Full Body Express</h2>
     <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">Full Body · 60 Minutes · Supersets + Core + Finisher + Mobility</p>
     <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">Fast and efficient: 45–60 sec rest between sets, nothing repeated from this week. Smith machine bars can weigh 15–25 lb less than a normal bar, so go by feel. Log Smith Squat on the Squat card, Incline Smith Press on the Bench card, Single-Leg Hip Thrust on the Hip Thrust card and the cable row on the Row card. Short on time? Do 1 round of walking lunges and 4 rounds of battle ropes.</p>
@@ -3601,7 +3644,7 @@ var ctrs={};for(var i=0;i<LIFTS.length;i++)ctrs[LIFTS[i]]=0;
 var logType='LEG DAY';
 var histFilt='all';
 var autoT=null;
-var currentPlan='fri-dec18-full-body-express';
+var currentPlan='mon-dec21-dynamic-lower-6040-new-lifts';
 var _currentSessId=null;
 
 // S() and L() defined earlier (before HARDCODED_XP init)
@@ -3671,6 +3714,7 @@ function syncLogType(){
 // Maps each plan ID to the session type that should auto-fill on the Log tab
 // Non-standard exercises per plan — auto-populated into Quick Log (names pre-filled, fully editable)
 var PLAN_QUICK_EXERCISES={
+  'mon-dec21-dynamic-lower-6040-new-lifts':['Broad Jump','Barbell Zercher Squat','Snatch-Grip RDL','Single-Arm DB Bench Press','DB Curtsy Lunge','Smith Machine Inverted Row','Nordic Hamstring Curl','Prone Incline Y-Raise','Hollow Body Hold','Air Bike Tabata'],
   'fri-dec18-full-body-express':['Smith Machine Squat','Incline Smith Press','Single-Leg DB Hip Thrust','Half-Kneeling Single-Arm Cable Row','DB Walking Lunge','Half-Kneeling Single-Arm DB Press','Ab Wheel Rollout','Farmer Carry','Battle Ropes'],
   'thu-dec17-upper-pump-pickleball-primer':['Cable Crossover','Chest-Supported T-Bar Row','Machine Shoulder Press','DB Lateral Raise','Incline DB Curl','Overhead Cable Triceps Extension','Banded Lateral Walk','Reverse Lunge to Knee Drive','Half-Kneeling Cable Lift'],
   'mon-dec14-dynamic-lower-6040':['Skater Jumps','Barbell Front Squat','B-Stance DB RDL','45° Hyperextension','Meadows Row','Landmine Reverse Lunge','Half-Kneeling Landmine Press','Copenhagen Plank','DB Pullover','Sled Push'],
@@ -3929,6 +3973,7 @@ var PLAN_QUICK_EXERCISES={
 };
 
 var PLAN_TYPES={
+  'mon-dec21-dynamic-lower-6040-new-lifts':'DYNAMIC LOWER · NEW LIFTS · 60/40',
   'fri-dec18-full-body-express':'FULL BODY EXPRESS',
   'thu-dec17-upper-pump-pickleball-primer':'UPPER PUMP + PICKLEBALL PRIMER',
   'mon-dec14-dynamic-lower-6040':'DYNAMIC LOWER FOCUS · 60/40',
