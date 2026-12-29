@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-28.2">
+<meta name="app-version" content="2026-12-29.1">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -358,7 +358,8 @@ footer span{color:var(--gold);}
   <div style="max-width:760px;margin:18px auto 0;">
     <div style="font-size:.62rem;text-transform:uppercase;letter-spacing:3px;color:var(--muted);margin-bottom:10px;">Choose Today's Plan</div>
     <select class="plan-dd" id="plan-dropdown" onchange="setPlan(this.value)">
-      <option value="mon-dec28-dynamic-lower-6040" selected>🦵⚡ Mon Dec 28 · Dynamic Lower 60/40 · 90 Min</option>
+      <option value="tue-dec29-upper-focus-6040-recover" selected>💪🧘 Tue Dec 29 · Upper Focus 60/40 · Move + Recover · 60 Min</option>
+      <option value="mon-dec28-dynamic-lower-6040">🦵⚡ Mon Dec 28 · Dynamic Lower 60/40 · 90 Min</option>
       <option value="mon-dec21-dynamic-lower-6040-new-lifts">🦵⚡ Mon Dec 21 · Dynamic Lower 60/40 · New Lifts · 60 Min</option>
       <option value="fri-dec18-full-body-express">⚡💪 Fri Dec 18 · Full Body Express · 60 Min</option>
       <option value="thu-dec17-upper-pump-pickleball-primer">💪🏓 Wed Dec 16 · Upper Pump + Pickleball Primer · 45 Min</option>
@@ -453,7 +454,50 @@ footer span{color:var(--gold);}
   <!-- FRI DEC 18 FULL BODY EXPRESS · 60 MIN -->
   <!-- MON DEC 21 DYNAMIC LOWER 60/40 · NEW LIFTS · 60 MIN -->
   <!-- MON DEC 28 DYNAMIC LOWER 60/40 · 90 MIN -->
-  <div class="plan-panel active" id="plan-mon-dec28-dynamic-lower-6040">
+  <!-- TUE DEC 29 UPPER FOCUS 60/40 · MOVE + RECOVER · 60 MIN -->
+  <div class="plan-panel active" id="plan-tue-dec29-upper-focus-6040-recover">
+    <h2 style="color:#00d4ff;margin:0 0 10px 0;">💪🧘 Tuesday, December 29 — Upper Focus · Move + Recover</h2>
+    <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">60% Upper · 40% Lower · 60 Minutes · Supersets + Core + Mobility + Flexibility</p>
+    <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">Sore from Monday plus pickleball, so keep the effort around 6–7 out of 10 with 2–3 reps left on every set. Log the T-Bar Row on the Cable Row card; everything else goes in Quick Log. Legs still tight after the warm-up? Skip the goblet squats and do a third round of leg curls and hip abduction. If a joint hurts, skip that move.</p>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Warm-up + Mobility</div><div class="ph-time">0–9 min</div></div>
+      <div class="ex" data-xp="10" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Easy Bike + Mobility Prime <span class="xp-badge">+10 XP</span></div><div class="ex-detail">Easy bike 4 min | Cat-cow ×8 | 90/90 hip switches ×6 each side | Band dislocates ×10 | Open books ×6 each side</div><div class="ex-tags"><span class="tag t-cardio">Cardio</span><span class="tag t-mobility">Mobility</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>💪</span><div class="ph-name">Superset A — Back + Chest</div><div class="ph-time">9–20 min</div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Chest-Supported T-Bar Row — 3 × 12 <span class="xp-badge">+40 XP</span></div><div class="ex-detail">70 → 90 → 90 | Pause at the top | Log on the Cable Row card</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Pec Deck Fly — 3 × 12 <span class="xp-badge">+40 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 100 → 115 → 130</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🏋️</span><div class="ph-name">Superset B — Lats + Shoulders</div><div class="ph-time">20–30 min</div></div>
+      <div class="ex" data-xp="40" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Close-Grip Lat Pulldown — 3 × 12 <span class="xp-badge">+40 XP</span></div><div class="ex-detail">120 → 130 → 140</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">DB Lateral Raise — 3 × 12 <span class="xp-badge">+30 XP</span></div><div class="ex-detail">15 → 20 → 20</div><div class="ex-tags"><span class="tag t-upper">Upper</span><span class="tag t-shoulder">Shoulder</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🎯</span><div class="ph-name">Superset C — Arms</div><div class="ph-time">30–37 min</div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Cable Rope Hammer Curl — 2 × 15 <span class="xp-badge">+25 XP</span></div><div class="ex-detail">35 → 40</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Rope Triceps Pushdown — 2 × 15 <span class="xp-badge">+25 XP</span></div><div class="ex-detail">50 → 60</div><div class="ex-tags"><span class="tag t-upper">Upper</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🦵</span><div class="ph-name">Tri-Set D — Light Legs</div><div class="ph-time">37–47 min</div></div>
+      <div class="ex" data-xp="30" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Goblet Box Squat — 2 × 10 <span class="xp-badge">+30 XP</span></div><div class="ex-detail">40 → 50 lb | Lower for 3 seconds</div><div class="ex-tags"><span class="tag t-lower">Lower</span><span class="tag t-mobility">Mobility</span></div></div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Seated Leg Curl — 2 × 12 <span class="xp-badge">+25 XP</span></div><div class="ex-detail">70 → 90</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Hip Abduction Machine — 2 × 15 <span class="xp-badge">+25 XP</span></div><div class="ex-detail"><strong>NEW</strong> | 90 → 110 | Side-to-side court strength</div><div class="ex-tags"><span class="tag t-lower">Lower</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🔥</span><div class="ph-name">Core</div><div class="ph-time">47–52 min</div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Dead Bug — 2 × 10 each side <span class="xp-badge">+25 XP</span></div><div class="ex-detail">Low back pressed into the floor</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+      <div class="ex" data-xp="25" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Stir-the-Pot — 2 × 8 each way <span class="xp-badge">+25 XP</span></div><div class="ex-detail"><strong>NEW</strong> | Forearms on a stability ball, small slow circles</div><div class="ex-tags"><span class="tag t-abs">Abs</span><span class="tag t-core">Core</span></div></div></div>
+    </div>
+
+    <div class="phase"><div class="ph-hdr"><span>🧘</span><div class="ph-name">Flexibility Finish</div><div class="ph-time">52–60 min</div></div>
+      <div class="ex" data-xp="15" onclick="tx(this)"><div class="ex-chk">✓</div><div class="ex-body"><div class="ex-name">Flexibility Finish <span class="xp-badge">+15 XP</span></div><div class="ex-detail">Couch stretch 45 sec each side | Pigeon pose 45 sec each side | Hamstring stretch 45 sec each side | Doorway pec stretch 30 sec each side | Child's pose with side reach 30 sec each side</div><div class="ex-tags"><span class="tag t-flexibility">Flexibility</span></div></div></div>
+    </div>
+
+    <p style="text-align:center;color:#00d4ff;margin-top:15px;font-weight:bold;font-size:1.1em;">💪🧘 KEEP THE BODY MOVING. LET'S BE GREAT, PAPPASITO! 👑</p>
+  </div>
+
+  <div class="plan-panel" id="plan-mon-dec28-dynamic-lower-6040">
     <h2 style="color:#00d4ff;margin:0 0 10px 0;">🦵⚡ Monday, December 28 — Dynamic Lower</h2>
     <p style="color:#00d4ff;font-weight:bold;margin:5px 0;">60% Lower · 40% Upper · 90 Minutes · Power + Strength + Core + Cardio + Flexibility</p>
     <p style="font-style:italic;color:#ff9f43;margin:5px 0 15px 0;">Pickleball tonight, so the leg work is explosive or moderate and nothing goes to failure. Log the Glute Drive on the Hip Thrust card and the T-Bar Row on the Cable Row card; everything else goes in Quick Log. Legs heavy? Drop the fourth hacksaw set and the third round of lunges. Eat 60–90 minutes before you play and do 3–5 minutes of shuffles.</p>
@@ -3593,8 +3637,8 @@ function L(k){try{var r=localStorage.getItem(k);return r?JSON.parse(r):null;}cat
 // ═══════ HARDCODED XP BASELINE (persists through iOS wipes) ═══════
 // This is your earned XP from completed sessions, baked into the file forever.
 // Updated after each session by Claude.
-var HARDCODED_XP = 24055;      // Synced Dec 28, 2026 to the phone's XP after the Dec 28 session (24,055, LVL 7 LEGACY BUILDER, 945 to LVL 8)
-var HARDCODED_DIAMONDS = 330;  // Synced Dec 28, 2026 to the phone's diamonds
+var HARDCODED_XP = 24305;      // Synced Dec 29, 2026 to the phone's XP after the Dec 28 pickleball (24,305, LVL 7 LEGACY BUILDER, 695 to LVL 8)
+var HARDCODED_DIAMONDS = 340;  // Synced Dec 29, 2026 to the phone's diamonds
 
 // Early init: ensure XP floor is written to localStorage before any UI renders
 try{
@@ -3694,7 +3738,7 @@ var ctrs={};for(var i=0;i<LIFTS.length;i++)ctrs[LIFTS[i]]=0;
 var logType='LEG DAY';
 var histFilt='all';
 var autoT=null;
-var currentPlan='mon-dec28-dynamic-lower-6040';
+var currentPlan='tue-dec29-upper-focus-6040-recover';
 var _currentSessId=null;
 
 // S() and L() defined earlier (before HARDCODED_XP init)
@@ -3764,6 +3808,7 @@ function syncLogType(){
 // Maps each plan ID to the session type that should auto-fill on the Log tab
 // Non-standard exercises per plan — auto-populated into Quick Log (names pre-filled, fully editable)
 var PLAN_QUICK_EXERCISES={
+  'tue-dec29-upper-focus-6040-recover':['Chest-Supported T-Bar Row','Pec Deck Fly','Close-Grip Lat Pulldown','DB Lateral Raise','Cable Rope Hammer Curl','Rope Triceps Pushdown','Goblet Box Squat','Seated Leg Curl','Hip Abduction Machine','Dead Bug','Stir-the-Pot'],
   'mon-dec28-dynamic-lower-6040':['Med Ball Rotational Throw','Kettlebell Swing','Hacksaw Squat','Neutral-Grip DB Bench Press','Glute Drive Machine','Chest-Supported T-Bar Row','Front-Rack KB Reverse Lunge','Arnold Press','Landmine Rotations','Hanging Knee Raise with Twist','Treadmill Split'],
   'mon-dec21-dynamic-lower-6040-new-lifts':['Broad Jump','Barbell Zercher Squat','Snatch-Grip RDL','Single-Arm DB Bench Press','DB Curtsy Lunge','Smith Machine Inverted Row','Nordic Hamstring Curl','Prone Incline Y-Raise','Hollow Body Hold','Air Bike Tabata'],
   'fri-dec18-full-body-express':['Smith Machine Squat','Incline Smith Press','Single-Leg DB Hip Thrust','Half-Kneeling Single-Arm Cable Row','DB Walking Lunge','Half-Kneeling Single-Arm DB Press','Ab Wheel Rollout','Farmer Carry','Battle Ropes'],
@@ -4024,6 +4069,7 @@ var PLAN_QUICK_EXERCISES={
 };
 
 var PLAN_TYPES={
+  'tue-dec29-upper-focus-6040-recover':'UPPER FOCUS · MOVE + RECOVER · 60/40',
   'mon-dec28-dynamic-lower-6040':'DYNAMIC LOWER · 60/40',
   'mon-dec21-dynamic-lower-6040-new-lifts':'DYNAMIC LOWER · NEW LIFTS · 60/40',
   'fri-dec18-full-body-express':'FULL BODY EXPRESS',
