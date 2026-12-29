@@ -6,7 +6,7 @@
 <title>Wa$h Fitness Tracker — Mr. Washington</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="WA$H">
-<meta name="app-version" content="2026-12-29.1">
+<meta name="app-version" content="2026-12-29.2">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--black:#020305;--white:#f2f0ff;--gray:#0a0c14;--mid:#14182a;--deep:#06070f;--muted:#484a68;--gold:#d4a843;--gold-l:#f0c96a;--gold-d:#5a3c08;--green:#4caf7d;--gl:#a8f5b8;--gd:#1a3a22;--red:#e04848;--blue-l:#80c0ff;--purple:#9b72d0;--teal:#3aada8;--amber:#e09030;--orange:#e06828;}
@@ -245,9 +245,13 @@ footer span{color:var(--gold);}
 @media(max-width:580px){.app-nav{padding:0 12px;}.screen{padding:0 10px 80px;}.sets-hdr,.set-row{grid-template-columns:24px 1fr 1fr 64px 22px;gap:3px;}}
 /* ═══════ RECOVERY & ACTIVITY (Apple Health / Whoop via Shortcut) ═══════ */
 .hk-card{max-width:760px;margin:12px auto 0;background:linear-gradient(135deg,#0a0c14 0%,#121a24 100%);border:1px solid #1d3040;border-radius:14px;padding:14px 16px;}
-.hk-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px;}
+.hk-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 10px;margin-bottom:8px;}
 .hk-ttl{font-family:'Bebas Neue',sans-serif;font-size:1rem;letter-spacing:3px;color:var(--teal);}
 .hk-sync{font-size:.62rem;color:var(--muted);letter-spacing:1px;text-transform:uppercase;}
+.hk-nav{display:flex;align-items:center;gap:2px;margin-left:auto;}
+.hk-nav .hk-sync{min-width:86px;text-align:center;color:var(--white);}
+.hk-arrow{width:40px;height:40px;background:none;border:none;color:var(--teal);font-size:1.5rem;line-height:1;cursor:pointer;padding:0;}
+.hk-arrow:disabled{opacity:.25;cursor:default;}
 .hk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
 .hk-tile{background:#0e1620;border:1px solid #1a2a38;border-radius:8px;padding:8px 10px;}
 .hk-lbl{font-size:.56rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);}
@@ -316,7 +320,7 @@ footer span{color:var(--gold);}
 
   <!-- RECOVERY & ACTIVITY — filled from Apple Health (incl. Whoop) via the "Send to WA$H" Shortcut; stays on this phone only -->
   <div class="hk-card" id="hk-card">
-    <div class="hk-head"><div class="hk-ttl">🫀 Recovery &amp; Activity</div><div class="hk-sync" id="hk-sync">Not synced yet</div></div>
+    <div class="hk-head"><div class="hk-ttl">🫀 Recovery &amp; Activity</div><div class="hk-nav"><button class="hk-arrow" type="button" id="hk-prev" onclick="hkStep(-1)" aria-label="Previous synced day" disabled>‹</button><div class="hk-sync" id="hk-sync" aria-live="polite">Not synced yet</div><button class="hk-arrow" type="button" id="hk-next" onclick="hkStep(1)" aria-label="Next synced day" disabled>›</button></div></div>
     <div class="hk-grid">
       <div class="hk-tile"><div class="hk-lbl">Sleep</div><div class="hk-val" id="hk-sleep">—</div></div>
       <div class="hk-tile"><div class="hk-lbl">Resting HR</div><div class="hk-val" id="hk-rhr">—</div></div>
@@ -5436,7 +5440,7 @@ function hkImport(text){
   for(var k in r.day)prev[k]=r.day[k];
   d.days[r.date]=prev;d.lastSync=new Date().toISOString();
   var keys=Object.keys(d.days).sort();while(keys.length>30){delete d.days[keys.shift()];}
-  S(SK_HK,d);
+  S(SK_HK,d);hkViewDate=r.date;
   var added=0,byDate={};
   for(var i=0;i<r.pickleball.length;i++){var pb=r.pickleball[i];(byDate[pb.date]=byDate[pb.date]||[]).push(pb);}
   for(var dd in byDate){var res=hkAddPickleball({date:dd,bouts:byDate[dd]});if(res.status==='added'||res.status==='merged')added++;}
@@ -5509,14 +5513,26 @@ function hkWeekPickleball(){
   }
   return out;
 }
+var hkViewDate=null; // day shown on the Recovery card; null = the latest synced day
+function hkStep(dir){
+  var keys=Object.keys(hkLoad().days).sort(),i=keys.indexOf(hkViewDate);
+  if(i<0)i=keys.length-1;
+  i+=dir;if(i<0||i>=keys.length)return;
+  hkViewDate=i===keys.length-1?null:keys[i];
+  hkMsg('');renderHealth();
+}
 function renderHealth(){
   try{
-    var d=hkLoad(),keys=Object.keys(d.days).sort(),day=keys.length?d.days[keys[keys.length-1]]:null;
+    var d=hkLoad(),keys=Object.keys(d.days).sort(),vi=keys.indexOf(hkViewDate);
+    if(vi<0)vi=keys.length-1;
+    var day=keys.length?d.days[keys[vi]]:null;
+    var pv=document.getElementById('hk-prev'),nx=document.getElementById('hk-next');
+    if(pv)pv.disabled=vi<=0;if(nx)nx.disabled=vi>=keys.length-1;
     function set(id,v,unit){var el=document.getElementById(id);if(!el)return;el.innerHTML=(v===undefined||v===null)?'—':(Number(v).toLocaleString()+(unit?'<small>'+unit+'</small>':''));}
     set('hk-sleep',day&&day.sleep,'h');set('hk-rhr',day&&day.rhr,'bpm');
     set('hk-steps',day&&day.steps,'');set('hk-cal',day&&day.cal,'');
     var sy=document.getElementById('hk-sync');
-    if(sy)sy.textContent=day?('Data for '+new Date(keys[keys.length-1]+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})):'Not synced yet';
+    if(sy)sy.textContent=day?(new Date(keys[vi]+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})):'Not synced yet';
     var em=document.getElementById('hk-empty');if(em)em.hidden=!!day;
     var w=hkWeekPickleball(),pbEl=document.getElementById('hk-pb');
     if(pbEl)pbEl.textContent=w.n?('🏓 Pickleball this week: '+w.n+' session'+(w.n===1?'':'s')+' · '+w.min+' min'+(w.cal?' · '+w.cal.toLocaleString()+' cal':'')):'🏓 Pickleball this week: none yet';
